@@ -14,3 +14,6 @@ vim.keymap.set('c', '<M-d>', function() require('matchprune').delete_forward() e
 ```
 
 The `delete_*_dwim` variants fall through to the opposite direction on fail.
+
+## TODO
+completion/picker query integration
